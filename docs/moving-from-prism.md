@@ -26,6 +26,10 @@ If your account is disabled or belongs to a Business, Enterprise or Edu
 workspace, write to support@openai.com from the address you used for Prism, with
 the subject "Prism project export issue". For a shared project, ask its owner.
 
+OpenAI's e-mail of 15 December said to write to support. The guide is newer and
+asks everyone with a personal account to use the portal, even if they have
+already written.
+
 Keep a copy of the archive.
 
 ## 2. Import into Folio
