@@ -6,7 +6,24 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- Settings has a "Delete account" section. It asks for the password and removes
+  the account with its projects, library, keys and sessions.
+- The demo project compiles when it opens.
+- Links to GitHub and to the OpenAI guide on the landing page, and a button to
+  Settings when no AI provider is set.
+
+### Changed
+
+- Prism went offline on 15 December 2026. The README, the migration guide and
+  the app now explain how to request projects from OpenAI.
+
+### Fixed
+
+- The AI chat saved the answer after the stream ended, so a reload right away
+  could lose it.
+- Cut-off letters in the landing headline and a stray scroll bar on phones.
 
 ## [0.2.0] - 2026-11-06
 

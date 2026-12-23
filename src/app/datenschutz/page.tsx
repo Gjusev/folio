@@ -168,7 +168,8 @@ export default function DatenschutzPage() {
         Informationsfreiheit Nordrhein-Westfalen (LDI NRW, Kavalleriestraße 2–4, 40213 Düsseldorf).
       </p>
       <p>
-        Für Auskünfte und Löschung genügt eine E-Mail an{" "}
+        Dein Konto und alle zugehörigen Daten kannst du jederzeit selbst unter „Einstellungen“
+        löschen. Für Auskünfte und Löschung genügt auch eine E-Mail an{" "}
         <a className="lp-link" href="mailto:info@mokka-agentur.de">
           info@mokka-agentur.de
         </a>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ApiTokensSettings } from "@/components/ApiTokensSettings";
 import { AppearanceSettings } from "@/components/AppearanceSettings";
+import { DeleteAccount } from "@/components/DeleteAccount";
 import { LlmSettings } from "@/components/LlmSettings";
 import { LogoutButton } from "@/components/LogoutButton";
 import { Wordmark } from "@/components/Wordmark";
@@ -41,6 +42,7 @@ export default async function SettingsPage() {
             <ZoteroSettings sealConfigured={sealConfigured()} />
             <ApiTokensSettings />
             <AppearanceSettings />
+            <DeleteAccount />
           </div>
         </div>
       </main>

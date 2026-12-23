@@ -9,6 +9,7 @@ import { graphDict } from "./graph-dict";
 import { landingDict } from "./landing-dict";
 import { letterDict } from "./letter-dict";
 import { libraryDict } from "./library-dict";
+import { accountDict } from "./account-dict";
 import { mailDict } from "./mail-dict";
 import { library2Dict } from "./library2-dict";
 import { onboardingDict } from "./onboarding-dict";
@@ -562,6 +563,7 @@ export const es = {
   ...aiDict.es,
   ...onboardingDict.es,
   ...mailDict.es,
+  ...accountDict.es,
 };
 export type MsgKey = keyof typeof es;
 export type Dict = { [K in MsgKey]: string };
@@ -1610,6 +1612,7 @@ export const en: Dict = {
   ...aiDict.en,
   ...onboardingDict.en,
   ...mailDict.en,
+  ...accountDict.en,
 };
 export const de: Dict = {
   ...baseDe,
@@ -1624,6 +1627,7 @@ export const de: Dict = {
   ...aiDict.de,
   ...onboardingDict.de,
   ...mailDict.de,
+  ...accountDict.de,
 };
 
 export const DICTS: Record<Lang, Dict> = { es, en, de };
