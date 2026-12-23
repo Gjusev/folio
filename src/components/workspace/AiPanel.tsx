@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { ChevronDown, Plus, Send, Settings, Square, X } from "lucide-react";
 import type { AiAction, AgentPlan, EvidenceItem } from "@/lib/ai-prompts";
@@ -362,9 +363,14 @@ export function AiPanel({
             {t(blocked === "off" ? "ai.policy.blocked.off" : "ai.policy.blocked.local")}
           </p>
         ) : (
-          <p className="mt-2">
-            {t("ai.disabled.body", { var1: "LLM_BASE_URL", var2: "LLM_MODEL" })}
-          </p>
+          <>
+            <p className="mt-2">
+              {t("ai.disabled.body", { var1: "LLM_BASE_URL", var2: "LLM_MODEL" })}
+            </p>
+            <Link href="/settings" className="btn btn-sm mt-4">
+              {t("settings.title")}
+            </Link>
+          </>
         )}
       </div>
     );

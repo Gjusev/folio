@@ -160,6 +160,9 @@ export function Landing({
           <a href="#self" className="lp-link lp-hide-s">
             {t("landing.nav.self")}
           </a>
+          <a href={REPO_URL} className="lp-link lp-hide-s">
+            GitHub
+          </a>
           <LangSwitcher />
           <Link href="/login" className="lp-link">
             {t("auth.login")}

@@ -65,7 +65,9 @@
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  padding-bottom: 0.06em;
+  /* Room for descenders: the gradient only paints inside the box. */
+  padding-bottom: 0.2em;
+  margin-bottom: -0.14em;
 }
 .lp-acc {
   background: linear-gradient(180deg, #d4f1f7 10%, var(--lp-accent) 100%);

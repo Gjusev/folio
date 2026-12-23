@@ -396,6 +396,13 @@ export function Workspace({ project, initialFiles, aiEnabled, userName }: Props)
 
   useEffect(() => () => void (pdfUrl.current && URL.revokeObjectURL(pdfUrl.current)), []);
 
+  // A fresh demo opens with ?compile, so a first visit starts with a finished PDF.
+  useEffect(() => {
+    if (!new URLSearchParams(window.location.search).has("compile")) return;
+    window.history.replaceState(null, "", window.location.pathname);
+    void runCompile();
+  }, [runCompile]);
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.defaultPrevented || !(e.ctrlKey || e.metaKey)) return;
@@ -1046,7 +1053,7 @@ export function Workspace({ project, initialFiles, aiEnabled, userName }: Props)
       ) : (
         <>
           <div
-            className="flex shrink-0 gap-2 overflow-x-auto border-b border-line px-3 sm:gap-4"
+            className="flex shrink-0 gap-2 overflow-x-auto overflow-y-hidden border-b border-line px-3 sm:gap-4"
             role="tablist"
             aria-label={t("ws.view")}
           >

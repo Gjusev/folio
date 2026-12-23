@@ -59,7 +59,7 @@ export function ProjectList({
         lang,
       });
       tourEvent("create-project");
-      router.push(`/projects/${project.id}`);
+      router.push(`/projects/${project.id}?compile`);
     } catch (err) {
       setError((err as Error).message);
       setBusy(null);

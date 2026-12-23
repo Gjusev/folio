@@ -59,7 +59,7 @@ export function AuthForm({
           const { project } = await api<{ project: { id: string } }>("POST", "/api/projects/demo", {
             lang,
           });
-          target = `/projects/${project.id}`;
+          target = `/projects/${project.id}?compile`;
         } catch {
           /* fall back to the welcome screen */
         }
