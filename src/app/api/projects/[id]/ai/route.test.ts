@@ -93,17 +93,9 @@ const ask = (cookie: string, id: string, mainId: string) =>
     ctx({ id }),
   );
 
-/** Persists after the stream closes; waitFor covers that async tail. */
-async function messagesOf(id: string) {
-  return vi.waitFor(async () => {
-    const rows = await db()
-      .select()
-      .from(schema.aiMessages)
-      .where(eq(schema.aiMessages.projectId, id));
-    expect(rows.length).toBeGreaterThan(0);
-    return rows;
-  });
-}
+/** Read once, without waiting: the turn must be stored when the stream ends. */
+const messagesOf = (id: string) =>
+  db().select().from(schema.aiMessages).where(eq(schema.aiMessages.projectId, id));
 
 describe("POST /api/projects/[id]/ai (framed NDJSON stream)", () => {
   it("emits think…think, text…text in order and persists ONLY the text answer", async () => {

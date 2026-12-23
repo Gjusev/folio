@@ -108,14 +108,15 @@ export const POST = route(async (req, { params }: Ctx) => {
         // Mid-stream failures ride the same frame shape so the reader stays one loop.
         controller.enqueue(frame({ kind: "text", text: `\n\n[${msg}]` }));
       } finally {
-        controller.close();
-        // Persist the turn so the conversation survives reloads.
+        // Persist the turn before closing: once the stream ends the client may
+        // reload, and the conversation has to be there.
         if (full.trim()) {
           const prompt = input.instruction || `[${input.action}]`;
           await addAiMessage(project.id, "user", input.action, prompt).catch(() => {});
           await addAiMessage(project.id, "assistant", input.action, full).catch(() => {});
           await recordAiUsage(project.id, input.action, endpoint.model).catch(() => {});
         }
+        controller.close();
       }
     },
     cancel() {
