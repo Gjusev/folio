@@ -442,6 +442,8 @@
   font-weight: 500;
   font-size: clamp(9rem, 4rem + 18vw, 22rem);
   line-height: 0.82;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.06em;
   letter-spacing: -0.05em;
   font-variant-numeric: tabular-nums;
   background: linear-gradient(180deg, #ffffff 10%, #5c616b 120%);

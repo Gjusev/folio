@@ -267,7 +267,12 @@ export function Landing({
             </p>
             <ol className="lp-steps">
               <li data-reveal style={rise(2)}>
-                {t("landing.prism.step1")}
+                <a
+                  href="https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide"
+                  className="lp-link"
+                >
+                  {t("landing.prism.step1")}
+                </a>
               </li>
               <li data-reveal style={rise(3)}>
                 <Link href={action} className="lp-link">
