@@ -3,14 +3,8 @@ import { NextResponse, type NextRequest } from "next/server";
 import { ZodError, type ZodType } from "zod";
 import { SESSION_COOKIE, getSessionUser, type SessionUser } from "@/lib/auth/session";
 import { env } from "@/lib/env";
-import {
-  DICTS,
-  LANG_COOKIE,
-  format,
-  isLang,
-  type Dict,
-  type MsgKey,
-} from "@/lib/i18n/dictionaries";
+import { DICTS, LANG_COOKIE, format, type Dict, type MsgKey } from "@/lib/i18n/dictionaries";
+import { requestLang } from "@/lib/i18n/request";
 import { rateLimit } from "@/lib/rate-limit";
 
 export class HttpError extends Error {
@@ -38,8 +32,10 @@ export function fail(
 
 /** Dict for this request's language: the folio_lang cookie, else Spanish. */
 export function reqDict(req: NextRequest): Dict {
-  const lang = req.cookies.get(LANG_COOKIE)?.value;
-  return isLang(lang) ? DICTS[lang] : DICTS.es;
+  // Same rule as the pages. A client that states no language at all (a script)
+  // keeps getting the Spanish source text.
+  const stated = req.cookies.has(LANG_COOKIE) || req.headers.has("accept-language");
+  return stated ? DICTS[requestLang(req)] : DICTS.es;
 }
 
 /** err.message in the request's language; unknown key keeps the Spanish text. */

@@ -9,8 +9,9 @@ import { closeDb } from "@/lib/db";
 import { resetRateLimits } from "@/lib/rate-limit";
 import { ctx, request, signUp } from "../../../test/helpers";
 
-// Server-side error messages follow the folio_lang cookie; without it the
-// Spanish text (the es dictionary source) is what the API has always returned.
+// Server-side error messages follow the folio_lang cookie, then the browser
+// language, like the pages do. A client that sends neither gets the Spanish
+// text (the es dictionary source).
 
 type FileDto = { id: string; path: string; version: number };
 
@@ -61,6 +62,19 @@ describe("API error i18n", () => {
     const es = await login(request("POST", "/api/auth/login", { body }), undefined);
     expect(es.status).toBe(401);
     expect(await errorOf(es)).toBe("Correo o contraseña incorrectos");
+  });
+
+  it("login 401 follows the browser language when there is no cookie", async () => {
+    const body = { email: "nobody@example.org", password: "wrong password" };
+    const attempt = async (headers: Record<string, string>) =>
+      errorOf(await login(request("POST", "/api/auth/login", { headers, body }), undefined));
+    expect(await attempt({ "accept-language": "en-US,en;q=0.9" })).toBe("Wrong e-mail or password");
+    expect(await attempt({ "accept-language": "de-DE,de;q=0.9" })).toBe(
+      "E-Mail oder Passwort falsch",
+    );
+    expect(await attempt({ "accept-language": "de", cookie: "folio_lang=en" })).toBe(
+      "Wrong e-mail or password",
+    );
   });
 
   it("login 429 is translated too and keeps the Retry-After header", async () => {
