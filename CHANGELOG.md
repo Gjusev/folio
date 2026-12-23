@@ -23,6 +23,8 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - The AI chat saved the answer after the stream ended, so a reload right away
   could lose it.
+- Error messages came in Spanish until you picked a language. They follow the
+  browser language now, like the pages.
 - Cut-off letters in the landing headline and a stray scroll bar on phones.
 
 ## [0.2.0] - 2026-11-06
