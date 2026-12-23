@@ -17,10 +17,11 @@ get reviewed → revise → submit.
 
 ## Why now
 
-- **Prism is closing.** OpenAI launched Prism on 27 January 2026 on top of
-  Crixet, a cloud LaTeX editor it had acquired, and is shutting it down on
-  **1 January 2027**; project data is deleted afterwards and cannot be
-  recovered ([OpenAI community announcement][prism-shutdown],
+- **Prism is offline.** OpenAI launched Prism on 27 January 2026 on top of
+  Crixet, a cloud LaTeX editor it had acquired. It announced the end for
+  1 January 2027 and switched it off before that. Projects can be
+  [requested from OpenAI](https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide) until **1 January 2027** and are deleted by
+  1 February 2027 ([OpenAI community announcement][prism-shutdown],
   [coverage][automater]). OpenAI's Prism-to-Codex migration guide points users to Codex, which edits
   files in a local folder and, in the guide's own words, "does not reproduce
   Prism's shared real-time editor" ([coverage][automater]).
@@ -76,7 +77,7 @@ companion work), verified but not yet merged.
 | Per-project AI policy binding collaborators | —                     | ◐ organisation-wide opt-out                | **branch:** any / local models only / off                                                   |
 | AI-use disclosure from a recorded log       | —                     | —                                          | **branch:** generated from the project's ledger                                             |
 | Self-hosting                                | —                     | ◐ Community Edition; AI is in hosted plans | ✓ Docker Compose, Dokploy                                                                   |
-| Your data after the vendor changes course   | deleted on 2027-01-01 | hosted                                     | your Postgres; Apache-2.0                                                                   |
+| Your data after the vendor changes course   | deleted by 2027-02-01 | hosted                                     | your Postgres; Apache-2.0                                                                   |
 
 [^p]:
     Capabilities as announced at launch, summarised in [this write-up][devto];

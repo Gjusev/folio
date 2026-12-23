@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/Gjusev/folio/blob/master/LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-5fb3c8"></a>
   <a href="https://folio.mokka-agentur.de"><img alt="Live demo" src="https://img.shields.io/badge/demo-folio.mokka--agentur.de-5fb3c8"></a>
-  <img alt="Prism closes 2027-01-01" src="https://img.shields.io/badge/Prism%20EOL-2027--01--01-8d929b">
+  <img alt="Prism is offline, request your projects by 2027-01-01" src="https://img.shields.io/badge/Prism-offline-8d929b">
   <img alt="Self-hosted · Docker" src="https://img.shields.io/badge/self--hosted-Docker-8d929b">
 </p>
 
@@ -56,15 +56,19 @@ with a scoped personal token.
 |                            **Project library**                            |                                   **AI review mode**                                   |
 |     ![Bibliography with cited/unused status](docs/images/library.jpg)     |    ![Review panel with scope, aspects and reviewer profile](docs/images/review.jpg)    |
 
-## Coming from Prism? Migrate in two steps
+## Coming from Prism? Ask for your files by 1 January
 
-Prism closes on **1 January 2027** and deletes its data. Your work does not have
-to go with it:
+Prism is already offline, so the old "Export all" button is gone. You can still
+get your projects, but only if you **ask OpenAI by 1 January 2027**. They delete
+the data by 1 February ([OpenAI guide](https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide)).
 
-1. In Prism: **Settings → Data Controls → Export all** (a ZIP with your sources).
-2. In Folio: create an account and use **Import ZIP**. The importer takes the
-   Prism export as-is (an end-to-end test checks it against a fixture of the
-   format), finds the main file and drops build artefacts. It also accepts
+1. With a personal ChatGPT account, use the OpenAI Privacy Portal: **Make a
+   Privacy Request → I have a consumer ChatGPT account → Download my data**. It
+   takes at least 24 hours. With a Business, Enterprise or Edu account, write to
+   support@openai.com.
+2. Unzip the archive, open the folder **Prism** and make a ZIP of one project.
+3. In Folio: create an account and use **Import ZIP**. The importer
+   finds the main file and drops build artefacts. It also accepts
    Overleaf projects and arXiv sources.
 
 From then on your documents are in your Postgres, exportable as ZIP at any time.

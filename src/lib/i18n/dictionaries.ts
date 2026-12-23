@@ -342,7 +342,7 @@ const baseEs = {
   "projects.sort.name": "Nombre",
   "projects.duplicate": "Duplicar",
   "projects.import.prism":
-    "¿Vienes de Prism u Overleaf? Settings → Data Controls → Export all (o Download Source) y sube aquí el ZIP: importa tal cual.",
+    "¿Vienes de Overleaf? Usa Download Source y sube aquí el ZIP. ¿De Prism? Pide tus datos a OpenAI antes del 1 de enero de 2027 y sube el ZIP de cada proyecto.",
   "share.title": "Compartir",
   "share.invite": "Invitar",
   "share.invited": "Invitación enviada",
@@ -872,7 +872,7 @@ const baseEn = {
   "projects.sort.name": "Name",
   "projects.duplicate": "Duplicate",
   "projects.import.prism":
-    "Coming from Prism or Overleaf? Settings → Data Controls → Export all (or Download Source) and upload the ZIP here: it imports as-is.",
+    "Coming from Overleaf? Use Download Source and upload the ZIP here. From Prism? Ask OpenAI for your data by 1 January 2027 and upload the ZIP of each project.",
   "share.title": "Share",
   "share.invite": "Invite",
   "share.invited": "Invitation sent",
@@ -1387,7 +1387,7 @@ const baseDe = {
   "projects.sort.name": "Name",
   "projects.duplicate": "Duplizieren",
   "projects.import.prism":
-    "Sie kommen von Prism oder Overleaf? Settings → Data Controls → Export all (oder Download Source) und laden Sie das ZIP hier hoch: es wird direkt importiert.",
+    "Sie kommen von Overleaf? Laden Sie das ZIP aus Download Source hier hoch. Von Prism? Fordern Sie Ihre Daten bis zum 1. Januar 2027 bei OpenAI an und laden Sie das ZIP jedes Projekts hoch.",
   "share.title": "Teilen",
   "share.invite": "Einladen",
   "share.invited": "Einladung gesendet",
