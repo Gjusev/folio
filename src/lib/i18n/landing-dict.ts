@@ -11,7 +11,7 @@ const es = {
   "landing.nav.self": "Instalar",
   "landing.hero.pill": "Código abierto · Autoalojado · Apache-2.0",
   "landing.hero.h": "El editor LaTeX que puedes *auditar.*",
-  "landing.hero.prism": "Folio importa su exportación tal cual.",
+  "landing.hero.prism": "Folio los importa.",
   "landing.hero.alt":
     "Folio compila el artículo en un contenedor aislado y el PDF aparece junto a la fuente.",
   "landing.film.btn": "Ver la película",
@@ -66,6 +66,7 @@ const es = {
   "landing.close.h": "Tu próximo artículo, en *tu* servidor.",
   "landing.hero.sub":
     "Folio es el espacio abierto para escribir artículos científicos con IA: tu modelo, tu servidor, citas que no se pueden inventar y cada cambio a la vista antes de aplicarlo.",
+  "landing.meta.title": "Folio: editor LaTeX con IA, código abierto, en tu servidor",
   "landing.cta.main": "Probar el proyecto demo",
   "landing.cta.more": "Ver qué incluye",
   "landing.cta.selfhost": "Instálalo en tu servidor",
@@ -164,7 +165,7 @@ const en: Record<keyof typeof es, string> = {
   "landing.nav.self": "Self-host",
   "landing.hero.pill": "Open source · Self-hosted · Apache-2.0",
   "landing.hero.h": "The LaTeX editor you can *audit.*",
-  "landing.hero.prism": "Folio imports its export as it is.",
+  "landing.hero.prism": "Folio imports them.",
   "landing.hero.alt":
     "Folio compiles the paper in an isolated container and the PDF appears beside the source.",
   "landing.film.btn": "Watch the film",
@@ -218,6 +219,7 @@ const en: Record<keyof typeof es, string> = {
   "landing.close.h": "Your next paper, on *your* server.",
   "landing.hero.sub":
     "Folio is the open workspace for writing scientific papers with AI: your model, your server, citations that cannot be invented, and every change in view before it lands.",
+  "landing.meta.title": "Folio: open-source LaTeX editor with AI, on your server",
   "landing.cta.main": "Try the demo project",
   "landing.cta.more": "See what is inside",
   "landing.cta.selfhost": "Run it on your server",
@@ -304,7 +306,7 @@ const de: Record<keyof typeof es, string> = {
   "landing.nav.self": "Selbst hosten",
   "landing.hero.pill": "Open Source · Selbst gehostet · Apache-2.0",
   "landing.hero.h": "Der LaTeX-Editor, den du *prüfst.*",
-  "landing.hero.prism": "Folio importiert den Export unverändert.",
+  "landing.hero.prism": "Folio importiert sie.",
   "landing.hero.alt":
     "Folio kompiliert den Artikel in einem isolierten Container, und das PDF erscheint neben dem Quelltext.",
   "landing.film.btn": "Film ansehen",
@@ -359,6 +361,7 @@ const de: Record<keyof typeof es, string> = {
   "landing.close.h": "Dein nächstes Paper, auf *deinem* Server.",
   "landing.hero.sub":
     "Folio ist der offene Arbeitsplatz für wissenschaftliches Schreiben mit KI: dein Modell, dein Server, Zitate, die sich nicht erfinden lassen, und jede Änderung sichtbar, bevor sie übernommen wird.",
+  "landing.meta.title": "Folio: LaTeX-Editor mit KI, Open Source, auf deinem Server",
   "landing.cta.main": "Demo-Projekt ausprobieren",
   "landing.cta.more": "Ansehen, was drinsteckt",
   "landing.cta.selfhost": "Auf deinem Server betreiben",
