@@ -70,14 +70,15 @@ const es = {
   "landing.cta.more": "Ver qué incluye",
   "landing.cta.selfhost": "Instálalo en tu servidor",
   // landing: Prism clock
-  "landing.prism.h": "Prism cierra en {n:día|días}.",
-  "landing.prism.closed": "Prism ya ha cerrado.",
+  "landing.prism.h": "Te quedan {n:día|días} para pedir tus proyectos de Prism.",
+  "landing.prism.closed": "Prism está apagado.",
   "landing.prism.until": "hasta el 1 de enero de 2027",
   "landing.prism.body":
-    "Folio importa la exportación de Prism tal cual. Desde ahí, tus artículos viven en tu propio Postgres, no en el calendario de otro.",
-  "landing.prism.step1": "En Prism: Settings → Data Controls → Export all.",
+    "Prism está apagado y OpenAI borra los datos como tarde el 1 de febrero. Pide tus archivos e impórtalos en Folio. Desde ahí viven en tu propio Postgres.",
+  "landing.prism.step1":
+    "Pide tus datos en el portal de privacidad de OpenAI. Tarda al menos 24 horas.",
   "landing.prism.step2": "Crea tu cuenta en Folio.",
-  "landing.prism.step3": "Importa el ZIP en Proyectos: Folio detecta el archivo principal.",
+  "landing.prism.step3": "Haz un ZIP de cada proyecto de la carpeta Prism e impórtalo.",
   // landing: the films (real clips; captions describe the feature, never "real capture")
   // landing: capabilities (poster list: capability name + one-sentence description)
   "landing.feat.title": "Qué hay dentro",
@@ -153,7 +154,7 @@ const es = {
   "projects.empty.hint":
     "Empieza con el proyecto demo, una plantilla o el ZIP de Prism u Overleaf.",
   "projects.import.prism":
-    "El importador acepta tal cual el ZIP de Prism (Settings → Data Controls → Export all), los proyectos de Overleaf y las fuentes de arXiv; detecta el archivo principal y descarta lo que no compila.",
+    "El importador acepta tal cual el ZIP de un proyecto de Prism, los proyectos de Overleaf y las fuentes de arXiv; detecta el archivo principal y descarta lo que no compila.",
   "projects.empty.tpl": "Elegir plantilla",
 } as const;
 
@@ -220,14 +221,15 @@ const en: Record<keyof typeof es, string> = {
   "landing.cta.main": "Try the demo project",
   "landing.cta.more": "See what is inside",
   "landing.cta.selfhost": "Run it on your server",
-  "landing.prism.h": "Prism closes in {n:day|days}.",
-  "landing.prism.closed": "Prism has closed.",
+  "landing.prism.h": "{n:day|days} left to ask for your Prism projects.",
+  "landing.prism.closed": "Prism is offline.",
   "landing.prism.until": "until 1 January 2027",
   "landing.prism.body":
-    "Folio imports the Prism export as it is. From then on your papers live in your own Postgres, not on someone else's schedule.",
-  "landing.prism.step1": "In Prism: Settings → Data Controls → Export all.",
+    "Prism is offline and OpenAI deletes the data by 1 February. Ask for your files and import them into Folio. From then on they live in your own Postgres.",
+  "landing.prism.step1":
+    "Ask for your data in the OpenAI Privacy Portal. It takes at least 24 hours.",
   "landing.prism.step2": "Create your Folio account.",
-  "landing.prism.step3": "Import the ZIP in Projects: Folio finds the main file.",
+  "landing.prism.step3": "Make a ZIP of each project in the Prism folder and import it.",
   "landing.feat.title": "What is inside",
   "landing.cap.1.s": "Write with AI",
   "landing.cap.1.d":
@@ -292,7 +294,7 @@ const en: Record<keyof typeof es, string> = {
   "projects.demo": "Demo project",
   "projects.empty.hint": "Start with the demo project, a template, or the Prism or Overleaf ZIP.",
   "projects.import.prism":
-    "The importer takes the Prism ZIP (Settings → Data Controls → Export all), Overleaf projects and arXiv sources as-is; it detects the main file and drops what does not compile.",
+    "The importer takes the ZIP of a Prism project, Overleaf projects and arXiv sources as-is; it detects the main file and drops what does not compile.",
   "projects.empty.tpl": "Choose a template",
 };
 
@@ -360,14 +362,15 @@ const de: Record<keyof typeof es, string> = {
   "landing.cta.main": "Demo-Projekt ausprobieren",
   "landing.cta.more": "Ansehen, was drinsteckt",
   "landing.cta.selfhost": "Auf deinem Server betreiben",
-  "landing.prism.h": "Prism schließt in {n:Tag|Tagen}.",
-  "landing.prism.closed": "Prism ist geschlossen.",
+  "landing.prism.h": "Noch {n:Tag|Tage}, um deine Prism-Projekte anzufordern.",
+  "landing.prism.closed": "Prism ist abgeschaltet.",
   "landing.prism.until": "bis zum 1. Januar 2027",
   "landing.prism.body":
-    "Folio importiert den Prism-Export unverändert. Danach liegen deine Arbeiten in deinem eigenen Postgres, nicht im Zeitplan eines anderen.",
-  "landing.prism.step1": "In Prism: Settings → Data Controls → Export all.",
+    "Prism ist abgeschaltet, und OpenAI löscht die Daten bis spätestens 1. Februar. Fordere deine Dateien an und importiere sie in Folio. Danach liegen sie in deinem eigenen Postgres.",
+  "landing.prism.step1":
+    "Fordere deine Daten im Datenschutzportal von OpenAI an. Das dauert mindestens 24 Stunden.",
   "landing.prism.step2": "Erstelle dein Folio-Konto.",
-  "landing.prism.step3": "Importiere das ZIP unter Projekte: Folio findet die Hauptdatei.",
+  "landing.prism.step3": "Packe jedes Projekt aus dem Ordner Prism als ZIP und importiere es.",
   "landing.feat.title": "Was drinsteckt",
   "landing.cap.1.s": "Mit KI schreiben",
   "landing.cap.1.d":
@@ -437,7 +440,7 @@ const de: Record<keyof typeof es, string> = {
   "projects.empty.hint":
     "Starte mit dem Demo-Projekt, einer Vorlage oder dem Prism- oder Overleaf-ZIP.",
   "projects.import.prism":
-    "Der Importer nimmt das Prism-ZIP (Settings → Data Controls → Export all), Overleaf-Projekte und arXiv-Quellen unverändert; er erkennt die Hauptdatei und verwirft, was nicht kompiliert.",
+    "Der Importer nimmt das ZIP eines Prism-Projekts, Overleaf-Projekte und arXiv-Quellen unverändert; er erkennt die Hauptdatei und verwirft, was nicht kompiliert.",
   "projects.empty.tpl": "Vorlage wählen",
 };
 

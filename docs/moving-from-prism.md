@@ -1,7 +1,8 @@
 # Moving from Prism to Folio
 
-Prism closes on **1 January 2027** and project data is deleted afterwards.
-This page is the whole migration: what to export, what arrives intact, what
+Prism is offline. You can ask OpenAI for your projects until **1 January 2027**,
+and they delete the data by 1 February 2027.
+This page is the whole migration: how to get your files, what arrives intact, what
 to redo, and what Folio does differently on the other side.
 
 If you have never run a server before, start with
@@ -9,13 +10,29 @@ If you have never run a server before, start with
 reference deployment is a single compose file. If you just want to look
 around, a friend's instance or your own takes about ten minutes to stand up.
 
-## 1. Export from Prism
+## 1. Get your files from OpenAI
 
-**Settings → Data Controls → Export all.** You get a ZIP with your projects'
-LaTeX sources (`.tex`, figures, `.bib`). Download it and keep a copy: after
-the shutdown there is no way to recover it.
+The export inside Prism stopped working when it went offline. These steps come
+from the [OpenAI guide](https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide), read on 23 December 2026:
+
+1. Go to the OpenAI Privacy Portal and select **Make a Privacy Request**.
+2. Select **I have a consumer ChatGPT account**, then **Download my data**.
+3. Sign in with the account you used for Prism and follow the steps.
+4. Wait for the e-mail. It takes at least 24 hours. Download the archive before
+   the deadline in the e-mail.
+5. Unzip it and look for the folder **Prism**.
+
+If your account is disabled or belongs to a Business, Enterprise or Edu
+workspace, write to support@openai.com from the address you used for Prism, with
+the subject "Prism project export issue". For a shared project, ask its owner.
+
+Keep a copy of the archive.
 
 ## 2. Import into Folio
+
+Make a ZIP of one project folder from the archive. (Folio was tested with the old
+Prism export. I have not seen one of the new archives yet, so if yours does not
+import, please open an issue.)
 
 Create an account on your Folio instance and use **Import ZIP** on the
 projects screen (or the welcome screen). The importer unpacks the archive,
